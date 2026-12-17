@@ -1,0 +1,66 @@
+body
+
+{
+    font-weight: bold;
+    color: rgba(245, 237, 6, 0.838);
+    background-image: url(blackjackbackground.jpg);
+    background-size: cover;
+    text-align: center;
+    font-size: 28px;
+    width: 0 auto;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+     
+}
+
+h1 {
+             background-color: black;                  /* border-radius: 13px; */
+    margin: 0 auto;
+    width: 100%;
+    margin-top: 50px;
+}
+
+h2{
+         background-color: black;                         /*border-radius: 17px; */
+    margin: 0 auto;
+    width: 100%;
+    margin-top: 30px;
+}
+
+#StartEL
+
+{
+     font-size: 28px;
+     padding: 10px;
+     background-color: goldenrod;
+     color: rgb(1, 136, 1);
+     font-weight: bold;
+     border-radius: 13px;
+}
+
+#messageEL
+{
+    font-size: 28px;
+    color: goldenrod;
+    margin: 0 auto;
+    width: 300px;
+    margin-top: 40px;
+}
+
+#newcard-el
+{
+    font-size: 28px;
+     padding: 10px;
+     background-color: goldenrod;
+     color: rgb(1, 136, 1);
+     font-weight: bold;
+     border-radius: 13px;
+}
+
+#player-details
+{
+    font-size: 28px;
+    color: goldenrod;
+    margin: 0 auto;
+    width: 300px;
+    margin-top: 8px;
+}
